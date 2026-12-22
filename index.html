@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>BioWall, the padel training wall that reads every shot</title>
+<meta name="description" content="Follow one padel ball from racket to wall and see how BioWall reads the swing, the body and the hit.">
+<meta name="theme-color" content="#101210">
+<link rel="icon" href="./favicon.svg" type="image/svg+xml">
+<link rel="preload" href="./fonts/mona-sans.woff2" as="font" type="font/woff2" crossorigin>
+<script>try{if(document.createElement('canvas').getContext('webgl2')&&!/[?&]still\b/.test(location.search))document.documentElement.classList.add('live')}catch(e){}</script>
+  <script type="module" crossorigin src="./assets/index-S73i5tkY.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-8rI6DZK6.css">
+</head>
+<body>
+<a class="skip" href="#contact">Skip to contact</a>
+<div class="stage" id="stage"></div>
+<svg class="ink" id="ink" aria-hidden="true"></svg>
+<header class="mark"><a href="#shot">BioWall</a></header>
+<main id="main">
+  <section class="scene" id="shot">
+    <div class="copy low">
+      <h1><span class="ln"><span>Every shot</span></span> <span class="ln"><span>tells a story.</span></span></h1>
+      <p>BioWall is the padel training wall that reads it.</p>
+    </div>
+    <p class="cue" aria-hidden="true"><i></i><span>Scroll</span></p>
+    <img class="still" src="./stills/1.webp" width="1600" height="900" loading="lazy" alt="A padel player on an indoor court, racket raised and ball in hand, facing BioWall.">
+  </section>
+
+  <section class="scene" id="sensor">
+    <div class="copy high">
+      <h2><span class="ln"><span>Engineered</span></span> <span class="ln"><span>to measure.</span></span></h2>
+      <p>One small unit clips to the racket handle and records every swing.</p>
+    </div>
+    <ul class="tags parts">
+      <li data-part="clip"><button type="button"><b>Clip</b><span>Grips the handle</span></button></li>
+      <li data-part="battery"><button type="button"><b>Battery</b><span>Rechargeable lithium cell</span></button></li>
+      <li data-part="bluetooth"><button type="button"><b>Bluetooth</b><span>Sends the swing to the phone</span></button></li>
+      <li data-part="motion"><button type="button"><b>Motion sensor</b><span>Measures acceleration and rotation</span></button></li>
+      <li data-part="cover"><button type="button"><b>Cover</b><span>3D-printed, protects the electronics</span></button></li>
+    </ul>
+    <img class="still" src="./stills/2.webp" width="1600" height="900" loading="lazy" alt="The handle sensor taken apart: clip, battery, Bluetooth board, motion sensor and cover.">
+  </section>
+
+  <section class="scene" id="hit">
+    <div class="copy">
+      <h2><span class="ln"><span>The racket</span></span> <span class="ln"><span>reads the hit.</span></span></h2>
+      <p>At contact, acceleration peaks. The sensor marks that instant and logs two things: how fast the racket moved, and how far the wrist bent.</p>
+    </div>
+    <ul class="tags"><li data-tag="wrist-in"><b>&minus;20&deg;</b></li><li data-tag="wrist-out"><b>+30&deg;</b><span>Wrist range</span></li></ul>
+    <img class="still" src="./stills/3.webp" width="1600" height="900" loading="lazy" alt="The racket meets the ball, with the wrist range drawn as an arc.">
+  </section>
+
+  <section class="scene" id="return">
+    <div class="copy">
+      <h2><span class="ln"><span>A plain wall</span></span> <span class="ln"><span>only returns</span></span> <span class="ln"><span>the ball.</span></span></h2>
+      <p>It can&rsquo;t tell you what went wrong. BioWall checks the racket, the body and the ball, so you can practise alone and still know what to change.</p>
+    </div>
+    <img class="still" src="./stills/4.webp" width="1600" height="900" loading="lazy" alt="The ball in flight, just after leaving the racket.">
+  </section>
+
+  <section class="scene" id="body">
+    <div class="copy right">
+      <h2><span class="ln"><span>The phone</span></span> <span class="ln"><span>watches the body.</span></span></h2>
+      <p>A phone at the side of the court films the shot and tracks the joints a racket sensor can&rsquo;t see. The video is analysed on the phone itself.</p>
+    </div>
+    <ul class="tags"><li data-tag="shoulder"><b>Shoulder</b><span>30&deg; to 120&deg;</span></li><li data-tag="elbow"><b>Elbow</b><span>70&deg; to 140&deg;</span></li><li data-tag="knee"><b>Knee</b><span>30&deg; or more on low balls</span></li></ul>
+    <img class="still" src="./stills/5.webp" width="1600" height="900" loading="lazy" alt="The ball flies towards the viewer. Behind it, lines mark the player's shoulder, elbow, hip and knee.">
+  </section>
+
+  <section class="scene" id="measure">
+    <div class="copy low">
+      <h2><span class="ln"><span>From motion</span></span> <span class="ln"><span>to measurement.</span></span></h2>
+      <p>A shot is good only when every check passes. Miss one, and the app saves the shot with its data, so you can see what to fix.</p>
+    </div>
+    <ul class="tags checks">
+      <li data-tag="zone"><b>Zone</b><span>The one you aimed for</span></li>
+      <li data-tag="speed"><b>Swing speed</b><span><i data-i="1" data-to="2">2</i> m/s or faster</span></li>
+      <li data-tag="wrist"><b>Wrist</b><span><i data-i="2" data-to="-20">&minus;20</i>&deg; to +<i data-i="2" data-to="30">30</i>&deg;</span></li>
+      <li data-tag="elbow-ok"><b>Elbow</b><span><i data-i="3" data-to="70">70</i>&deg; to <i data-i="3" data-to="140">140</i>&deg;</span></li>
+    </ul>
+    <img class="still" src="./stills/6.webp" width="1600" height="900" loading="lazy" alt="The ball's flight path with four checks marked along it.">
+  </section>
+
+  <section class="scene" id="wall">
+    <div class="copy">
+      <h2><span class="ln"><span>Every target</span></span> <span class="ln"><span>has a height</span></span> <span class="ln"><span>for a reason.</span></span></h2>
+      <p>Eight zones are placed to keep your joints in a safe range. Reach the low ones and your knees have to bend.</p>
+    </div>
+    <ul class="tags"><li data-tag="strip"><b>Light strip</b></li><li data-tag="piezo"><b>Impact sensor</b><span>One behind each zone</span></li><li data-tag="board"><b>Control board</b><span>Connects all eight</span></li></ul>
+    <img class="still" src="./stills/7.webp" width="1600" height="900" loading="lazy" alt="BioWall with its panel turned see-through: a timber frame, eight impact sensors and one control board.">
+  </section>
+
+  <section class="scene" id="answer">
+    <div class="copy">
+      <h2><span class="ln"><span>Green</span></span> <span class="ln"><span>means good.</span></span></h2>
+      <p>The sensor names the zone and the light strip answers, green or red. It is designed to respond within 10 milliseconds.</p>
+    </div>
+    <img class="still" src="./stills/8.webp" width="1600" height="900" loading="lazy" alt="Zone E is marked green and the light strip along the top of the wall glows green.">
+  </section>
+
+  <section class="scene" id="contact">
+    <div class="copy">
+      <h2><span class="ln"><span>Get in touch.</span></span></h2>
+      <p>Questions about BioWall, or an idea for it? Send a message.</p>
+      <div class="acts">
+        <a class="btn" href="https://www.linkedin.com/in/kareem-al-trdah-2321122b7/" target="_blank" rel="noopener">Message on LinkedIn</a>
+      </div>
+      <button type="button" class="again" id="again">Watch the shot again</button>
+    </div>
+  </section>
+</main>
+<div class="veil" id="veil"></div>
+</body>
+</html>
